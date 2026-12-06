@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="{{ page.description | default: site.description | escape }}">
+    <title>{% if page.title %}{{ page.title | escape }} · {% endif %}{{ site.title | escape }}</title>
+    <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="site-header">
+        <a class="site-brand" href="{{ '/' | relative_url }}"><span class="site-brand__mark" aria-hidden="true">E</span><span>ETHAN<span class="site-brand__dot">.</span></span></a>
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="{{ '/' | relative_url }}">Home</a>
+          <a href="{{ '/about/' | relative_url }}">About</a>
+          <a href="{{ '/experience' | relative_url }}">Experience</a>
+          <a href="{{ '/contact' | relative_url }}">Contact</a>
+        </nav>
+      </header>
+      <main id="main-content">
+        {{ content }}
+      </main>
+      <footer class="site-footer">
+        <span>© {{ site.time | date: "%Y" }} Ethan Peterson</span>
+        <a href="{{ '/' | relative_url }}">BACK TO START ↑</a>
+      </footer>
+    </div>
+  </body>
+</html>

@@ -1,7 +1,7 @@
 ---
 layout: page
-title: "Projects"
-permalink: /projects
+title: "Experience"
+permalink: /experience
 ---
 
 Some of my work.
